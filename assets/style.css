@@ -61,6 +61,7 @@ body {
   font-variant-numeric: tabular-nums;
 }
 img, svg { display: block; max-width: 100%; }
+img { height: auto; }
 a { color: var(--primary); text-underline-offset: 3px; }
 a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 8px; }
 h1, h2, h3 { margin: 0 0 8px; line-height: 1.25; color: var(--text); text-wrap: balance; }
