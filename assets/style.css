@@ -446,3 +446,31 @@ h3 { font-weight: 500; letter-spacing: -0.005em; }
 /* Show the sample X-ray uncropped, at its own proportions */
 .scan { aspect-ratio: 575 / 630; }
 .scan img { object-fit: contain; }
+
+/* New app icon as the brand mark */
+img.logo { border-radius: 22%; object-fit: cover; }
+.footer-brand img.logo { width: 30px; height: 30px; }
+.device-bar img.logo { width: 28px; height: 28px; }
+
+/* Web App call to action */
+.hero-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+.btn-web { display: inline-flex; align-items: center; gap: 12px; padding: 10px 24px 10px 20px; border-radius: 999px; border: 2px solid var(--primary); color: var(--primary); background: var(--surface); text-decoration: none; text-align: left; line-height: 1.15; transition: background-color 180ms cubic-bezier(.22,1,.36,1), transform 180ms cubic-bezier(.22,1,.36,1); }
+.btn-web span { display: flex; flex-direction: column; }
+.btn-web small { font-size: var(--t-small); font-weight: 500; color: var(--muted); }
+.btn-web strong { font-size: 1.15rem; font-weight: 600; }
+.btn-web:hover { background: var(--surface-tint); transform: translateY(-1px); }
+.hero-sync { max-width: 60ch; margin: 8px auto 0; color: var(--muted); font-size: var(--t-small); }
+.web-band { display: grid; grid-template-columns: 1.4fr 1fr; gap: 32px; align-items: center; padding: 40px; border-radius: var(--r-card); background: var(--band); color: #eaf2ff; }
+.web-band h2 { color: #fff; margin-top: 0; }
+.web-band p { color: #c9d6f2; max-width: 60ch; }
+.web-band .ticks li { color: #eaf2ff; }
+.web-band-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
+.btn-web-light { background: #fff; border-color: #fff; color: #072367; }
+.btn-web-light small { color: #3a4767; }
+.btn-web-light:hover { background: #e8eef5; }
+:root[data-theme="dark"] .btn-web-light { color: #072367; }
+@media (max-width: 759px) { .web-band { grid-template-columns: 1fr; padding: 28px 22px; } .web-band-actions { align-items: stretch; } .btn-web, .btn-play { justify-content: center; } }
+@media (prefers-reduced-motion: reduce) { .btn-web { transition: none; } }
+.legal th[scope="rowgroup"] { background: var(--surface-tint); color: var(--text); font-weight: 600; text-align: left; }
+.x-link { display: inline-flex; align-items: center; gap: 10px; margin-top: 20px; padding: 10px 18px; border-radius: 999px; border: 1px solid var(--band-line, rgba(255,255,255,.25)); color: #fff; text-decoration: none; font-weight: 500; transition: background-color 180ms cubic-bezier(.22,1,.36,1); }
+.x-link:hover { background: rgba(255,255,255,.1); }

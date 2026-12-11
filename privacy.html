@@ -4,14 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Vision privacy policy</title>
-  <meta name="description" content="How the Vision app for iOS and Android handles scans, clinical context, anonymous IDs and subscription data.">
+  <meta name="description" content="How the Vision Android app and Web App handle your account, scans, clinical context and subscription data.">
   <meta name="theme-color" content="#006874" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0e1415" media="(prefers-color-scheme: dark)">
-  <link rel="icon" type="image/png" href="assets/icon-512.png">
+  <meta property="og:image" content="https://ajunamikedevs.github.io/vision-site/assets/icon-1024.png">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Lexend:wght@400;500;600&display=swap">
-  <link rel="stylesheet" href="assets/style.css?v=20261209b">
+  <link rel="stylesheet" href="assets/style.css?v=20261211">
   <script>try{var t=localStorage.getItem('vision-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 </head>
 <body class="page">
@@ -21,7 +24,7 @@
   <header class="site-header">
     <nav class="container nav" aria-label="Main">
       <a class="brand" href="index.html">
-        <svg class="logo" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#072367"/><path d="M14.5 9h7M16 9v6.5l-5.2 9.3A2.2 2.2 0 0 0 12.7 28h10.6a2.2 2.2 0 0 0 1.9-3.2L20 15.5V9" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.6 22.5h10.8" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+        <img class="logo" src="assets/icon-192.png" width="36" height="36" alt="">
         <span>Vision</span>
       </a>
       <ul class="nav-links" id="nav-links">
@@ -45,21 +48,21 @@
   <main id="main">
     <div class="container page-head">
       <h1>Privacy policy</h1>
-      <p>For the <strong>Vision</strong> app for Android (coming soon to iPhone), published by MediSync Medical Solutions. Effective date and last updated: December 4, 2026.</p>
+      <p>For the <strong>Vision</strong> app for Android and the <a href="https://vision-reference-mcp-server--ajunamikedevs.replit.app" target="_blank" rel="noopener noreferrer">Vision Web App</a> (a progressive web app for iPhone, desktop and other browsers), published by MediSync Medical Solutions. Effective date and last updated: December 11, 2026.</p>
     </div>
 
     <article class="container legal">
       <div class="notice" role="note">
         <h2 style="margin-top:0">The short version</h2>
         <ul>
-          <li>You do not give us your name or email to use Vision. Sign-in is anonymous, and a hashed (one-way scrambled) device identifier is used only to enforce the free-tier scan allowance.</li>
-          <li>When you tap Analyse, only the de-identified scan image you selected and the clinical context you typed are sent to the Vision server and to Google Gemini to produce the AI report.</li>
-          <li>Sample cases run fully on your device. Opening one sends nothing to our server or to Google Gemini.</li>
-          <li>SBAR handover notes and PDF exports are created on your device, for Vision Pro users and on sample reports. They are not sent to our server.</li>
-          <li>We do <strong>not</strong> permanently store uploaded scans, clinical text or the generated reports. Our server keeps only an anonymous user ID, a hashed device identifier, scan counts and your subscription status.</li>
-          <li>Vision does not sync scans, reports or any health data to iCloud, and does not read from or write to Apple Health.</li>
+          <li>You sign in to Vision with Google or with an email and password, through Firebase Authentication. We keep your <strong>email address</strong>, your Firebase user ID and your sign-in method so we can run your account, keep your plan and scan allowance in sync between Android and the Web App, and send receipts and account notices.</li>
+          <li>When you tap Analyse, only the de-identified scan image you selected and the clinical context you typed are sent to the Vision server and to Google Gemini to produce the AI report. <strong>You must remove all patient identifiers first.</strong></li>
+          <li>Sample cases need no upload. Opening one never uses a scan and sends no image to Google Gemini.</li>
+          <li>We do <strong>not</strong> permanently store uploaded scans, clinical text or the generated reports.</li>
+          <li>Payments are handled by Google Play and RevenueCat (Android) and by AgentaOS (Web App). We never see or store your full card number.</li>
+          <li>A hashed (one-way scrambled) device identifier is used only to enforce the free-tier allowance and prevent abuse.</li>
           <li>We do not use your data for advertising, we do not sell it, and we do not track you across other companies' apps or websites.</li>
-          <li>To delete your data, tap <strong>Delete My Data</strong> in the app, or email <a href="mailto:medisyncmedicalsolutions@gmail.com">medisyncmedicalsolutions@gmail.com</a>.</li>
+          <li>To delete your account and data, choose <strong>Delete Account &amp; Data</strong> in the app or the Web App, or email <a href="mailto:medisyncmedicalsolutions@gmail.com">medisyncmedicalsolutions@gmail.com</a>.</li>
         </ul>
       </div>
 
@@ -83,35 +86,43 @@
 
       <h2 id="who">1. Who we are</h2>
       <p>Vision is provided by MediSync Medical Solutions, Kampala, Uganda ("we", "us"). We are responsible for the personal data described in this policy. You can reach us at <a href="mailto:medisyncmedicalsolutions@gmail.com">medisyncmedicalsolutions@gmail.com</a>.</p>
-      <p>This policy covers the Vision app for iOS and Android, and this website. The website does not use cookies, analytics or tracking. It remembers your light or dark theme choice in your own browser only.</p>
+      <p>This policy covers the Vision app for Android, the Vision Web App and this website. The website does not use cookies, analytics or tracking. It remembers your light or dark theme choice in your own browser only.</p>
 
       <h2 id="collect">2. What we collect and why</h2>
       <div class="table-wrap">
         <table>
           <thead><tr><th scope="col">Data</th><th scope="col">Why</th><th scope="col">Kept by us?</th></tr></thead>
           <tbody>
-            <tr><td>De-identified scan image you choose to photograph or upload</td><td>To generate the AI report you asked for</td><td>No. Processed in transit only and not permanently stored on our server.</td></tr>
-            <tr><td>Clinical context you type (age, sex, modality, urgency, symptoms, history)</td><td>To generate the AI report</td><td>No. Same as the image.</td></tr>
-            <tr><td>Anonymous user ID (from Firebase Anonymous Authentication; no name, email or password)</td><td>To count your scans and link your subscription, without knowing who you are</td><td>Yes</td></tr>
-            <tr><td>Hashed device identifier (a salted one-way hash of a device identifier: on iOS a random identifier the app keeps in the device Keychain, on Android the Android device ID; the raw identifier never leaves your device)</td><td>Free-tier quota enforcement and fraud prevention, so the free allowance cannot be reset by reinstalling. Not used for advertising or tracking.</td><td>Yes</td></tr>
-            <tr><td>Scan counts and reset dates</td><td>To apply the Free (3 per month) and Pro (100 per month) allowances</td><td>Yes</td></tr>
-            <tr><td>Subscription status: Apple App Store or Google Play product, transaction or purchase token, and expiry date</td><td>To confirm and restore a Vision Pro subscription</td><td>Yes</td></tr>
-            <tr><td>App integrity signals (Firebase App Check, using App Attest on iOS and Play Integrity on Android)</td><td>To confirm requests come from a genuine copy of the app and protect the service from abuse</td><td>No. Checked by Apple or Google and our server; we keep only the result of the check.</td></tr>
+            <tr><th scope="rowgroup" colspan="3">Account data</th></tr>
+            <tr><td>Email address</td><td>To create and run your account, sync your plan and allowance between Android and the Web App, and send receipts and account notices</td><td>Yes, while your account exists</td></tr>
+            <tr><td>Firebase user ID (UID) and sign-in method (Google Sign-In or email and password), through Firebase Authentication</td><td>To identify your account securely on Android and the web. Your password is handled by Firebase; we never see it.</td><td>Yes, while your account exists</td></tr>
+            <tr><th scope="rowgroup" colspan="3">Scans and clinical context</th></tr>
+            <tr><td>De-identified X-ray, CT, MRI or ultrasound image you choose to photograph or upload</td><td>To generate the AI report you asked for</td><td>No. Processed in transit only and not permanently stored on our server.</td></tr>
+            <tr><td>Optional clinical context you type: age, biological sex, suspected modality, triage urgency, presenting symptoms and relevant history</td><td>To generate the AI report</td><td>No. Same as the image.</td></tr>
+            <tr><th scope="rowgroup" colspan="3">Billing and subscription data</th></tr>
+            <tr><td>Subscription tier, status, billing period and renewal or end date</td><td>To give you the right plan on every device</td><td>Yes</td></tr>
+            <tr><td>Web App: invoices, receipts and transaction references processed by AgentaOS</td><td>To bill Web App subscriptions and let you view invoices and receipts</td><td>Yes, including as required by law</td></tr>
+            <tr><td>Android: Google Play purchase token and product, and RevenueCat subscriber records</td><td>To confirm, restore and sync a Vision Pro subscription bought in Google Play</td><td>Yes</td></tr>
+            <tr><th scope="rowgroup" colspan="3">Usage and quota data</th></tr>
+            <tr><td>Scan counts and reset dates</td><td>To apply the Free (3 live scans a month) and Vision Pro (100 live scans a month) allowances</td><td>Yes</td></tr>
+            <tr><td>Hashed device identifier (a salted one-way hash; the raw identifier never leaves your device)</td><td>Only to enforce free-tier allowances and prevent abuse, so the free allowance cannot be reset by reinstalling or making new accounts. Not used for advertising or tracking.</td><td>Yes. See <a href="#keep">how long we keep data</a>.</td></tr>
+            <tr><td>App integrity signals (Firebase App Check with Play Integrity on Android)</td><td>To confirm requests come from a genuine copy of the app and protect the service from abuse</td><td>No. We keep only the result of the check.</td></tr>
             <tr><td>Basic request logs (method, path, status code, time)</td><td>To run and secure the service</td><td>Briefly, for operations. They do not contain images or clinical text.</td></tr>
           </tbody>
         </table>
       </div>
-      <p>We do <strong>not</strong> collect your name, email address, phone number, contacts, location or advertising identifier (IDFA or Android advertising ID) through the app, and we do not track you across other companies' apps or websites. If you email us, we receive your email address and whatever you choose to write.</p>
-      <p>The app asks for camera (and, on iOS, photo library) access only so you can photograph or pick a scan. Reports you generate stay on your device unless you choose to share or export them; they are not permanently stored on our server.</p>
-      <p><strong>Sample cases and exports.</strong> Sample reports are saved inside the app and open offline, with no request to our server or to Google Gemini. SBAR notes and PDF files are created on your device. Vision does not connect to any outside guideline service while making a report.</p>
+      <p>We do <strong>not</strong> collect your phone number, contacts, location or advertising identifier (IDFA or Android advertising ID), and we do not track you across other companies' apps or websites. If you sign in with Google, we receive your email address from Google; we do not access your other Google data. If you email us, we receive your email address and whatever you choose to write.</p>
+      <p><strong>We do not store card numbers.</strong> Card and bank details are entered with Google Play or AgentaOS and are never sent to or stored by Vision.</p>
+      <p>The app and the Web App ask for camera or photo access only so you can photograph or pick a scan. Reports you generate stay on your device or in your browser unless you choose to share or export them; they are not permanently stored on our server. The Web App keeps you signed in using your browser's storage.</p>
+      <p><strong>Sample cases and exports.</strong> Sample reports are prepared in advance and never send an image to Google Gemini or use a scan. SBAR notes and PDF files are created on your device. Vision does not connect to any outside guideline service while making a report.</p>
       <p><strong>No iCloud or Apple Health.</strong> Vision does not sync scans, reports, clinical context or any other health data to iCloud, does not include them in iCloud backups, and does not use Apple HealthKit.</p>
       <p> Photos taken in the app are deleted from the app's cache when you clear the scan, reset, or next open the app.</p>
 
       <h2 id="processing">3. How a scan is processed</h2>
       <ol>
-        <li>You select a de-identified image and tap Analyse. The app sends the image and the clinical context over an encrypted (HTTPS) connection to our server.</li>
-        <li>Our server checks your allowance and forwards the image and context to Google's Gemini AI service.</li>
-        <li>Gemini returns a structured report. Our server passes it back to your phone and updates your scan count.</li>
+        <li>You select a de-identified image in the app or the Web App and tap Analyse. The app sends the image and the clinical context over an encrypted (HTTPS) connection to our server.</li>
+        <li>Our server checks your sign-in and your allowance and forwards the image and context to Google's Gemini AI service.</li>
+        <li>Gemini returns a structured report. Our server passes it back to your device and updates your scan count.</li>
         <li>The image, clinical text and generated report are not permanently stored: they are not written to our database or logs.</li>
       </ol>
 
@@ -119,37 +130,42 @@
       <p>We use these providers to run Vision. Each processes data under its own terms and privacy policy:</p>
       <ul>
         <li><strong>Google Gemini API</strong> (Google LLC): AI analysis of the scan and clinical context. <a href="https://ai.google.dev/gemini-api/terms" rel="noopener">Gemini API terms</a>.</li>
-        <li><strong>Google Firebase</strong> (Google LLC): anonymous sign-in and App Check. <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase privacy</a>.</li>
+        <li><strong>Google Firebase</strong> (Google LLC): Firebase Authentication (Google Sign-In and email and password) and App Check. <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase privacy</a>.</li>
         <li><strong>Apple App Store</strong> (Apple Inc.): subscriptions and payments on iOS. We never see your card or bank details. <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple privacy policy</a>.</li>
         <li><strong>Google Play</strong> (Google LLC): subscriptions and payments on Android. We never see your card or bank details. <a href="https://policies.google.com/privacy" rel="noopener">Google privacy policy</a>.</li>
-        <li><strong>Replit</strong>: hosting for our server and its database. <a href="https://replit.com/privacy-policy" rel="noopener">Replit privacy policy</a>.</li>
+        <li><strong>RevenueCat</strong>: manages and syncs Google Play subscription status for Vision Pro. <a href="https://www.revenuecat.com/privacy" rel="noopener">RevenueCat privacy policy</a>.</li>
+        <li><strong>AgentaOS</strong>: subscription billing, invoices and receipts for the Web App. We never see your full card number.</li>
+        <li><strong>Replit</strong>: hosting for our server, its database and the Web App. <a href="https://replit.com/privacy-policy" rel="noopener">Replit privacy policy</a>.</li>
       </ul>
       <p>We do not use your data for advertising, we do not sell it, and we do not share it with data brokers.</p>
 
       <h2 id="patient">5. Patient information</h2>
-      <p>Vision is designed to work without identifying the patient. Before analysing an image you must remove names, dates of birth, hospital or record numbers, faces and any other identifiers, and only upload images you are permitted to use. You are responsible for following the confidentiality and data-protection rules that apply to you and your organisation.</p>
+      <p>Vision is designed to work without identifying the patient. <strong>Before uploading any image you must remove or crop out all protected health information and patient identifiers</strong>, including names, dates of birth, hospital or record numbers, faces and any other identifiers, and only upload images you are permitted to use. You are responsible for following the confidentiality and data-protection rules that apply to you and your organisation.</p>
 
       <h2 id="keep">6. How long we keep data</h2>
       <ul>
         <li>Scan images, clinical text and AI reports: not permanently stored on our server; discarded once the analysis is returned to you.</li>
-        <li>Anonymous user ID, hashed device identifier, scan counts and subscription status: for as long as you use the app, or until you delete them with Delete My Data or by email.</li>
+        <li>Email address, Firebase user ID, scan counts and subscription status: for as long as your account exists, until you choose Delete Account &amp; Data or ask us by email.</li>
+        <li>Anonymized device quota counters (the hashed device identifier and its free-scan count) may be kept after account deletion, only to stop the free allowance being reset by deleting and re-creating accounts.</li>
+        <li>Billing records, invoices and transaction references: kept for as long as tax, accounting and other laws require, even after account deletion.</li>
         <li>Support emails: as long as needed to answer you and keep a record of the request.</li>
       </ul>
 
       <h2 id="security">7. Security</h2>
-      <p>Data in transit is encrypted with HTTPS. The AI service key is held only on our server, not in the app. Requests carry a Firebase sign-in token and an App Check token so the server can reject requests that do not come from the app. No system is perfectly secure, and we cannot guarantee absolute security.</p>
+      <p>Data in transit is encrypted with HTTPS. The AI service key is held only on our server, not in the app. Requests carry a Firebase sign-in token so the server can reject requests that are not from a signed-in user; the Android app also sends an App Check token. No system is perfectly secure, and we cannot guarantee absolute security.</p>
 
       <h2 id="rights">8. Your choices and rights</h2>
-      <p>Depending on where you live, you may have the right to access, correct, delete or restrict the use of your personal data, to object to processing, to data portability, and to complain to a data-protection authority. Because we do not know who you are, we will ask for the App user ID shown on the account screen in the app to find your record. Email <a href="mailto:medisyncmedicalsolutions@gmail.com">medisyncmedicalsolutions@gmail.com</a> to make a request.</p>
+      <p>Depending on where you live, you may have the right to access, correct, delete or restrict the use of your personal data, to object to processing, to data portability, and to complain to a data-protection authority. Please email us from the address on your Vision account so we can find your record. Email <a href="mailto:medisyncmedicalsolutions@gmail.com">medisyncmedicalsolutions@gmail.com</a> to make a request.</p>
       <p>The legal bases we rely on, where the law requires one, are: performing the service you asked for (analysis, allowances, subscriptions), our legitimate interest in preventing abuse and keeping the service secure, and your consent for sending scan images and clinical context for processing, which you give on the consent screen.</p>
 
       <h2 id="delete">9. Deleting your data</h2>
-      <p>You can delete the data our server holds about you (anonymous user ID, hashed device identifier, scan counts and subscription record) in either of two ways:</p>
+      <p>You can permanently delete your Vision account and the data linked to it (email address, Firebase user ID, scan counts and subscription record) in either of two ways:</p>
       <ol>
-        <li><strong>In the app:</strong> open Vision, go to the account screen and tap <strong>Delete My Data</strong>, then confirm. Your server record is deleted and the app's local data is cleared.</li>
-        <li><strong>By email:</strong> copy the <strong>App user ID</strong> from the account screen and email it to <a href="mailto:medisyncmedicalsolutions@gmail.com?subject=Vision%20data%20deletion%20request">medisyncmedicalsolutions@gmail.com</a> with the subject "Vision data deletion request". We will delete the record linked to that ID and confirm by email.</li>
+        <li><strong>In the app or the Web App:</strong> open your account and choose <strong>Delete Account &amp; Data</strong>, then confirm. Your account and user-scoped server data are deleted and the app's local data is cleared.</li>
+        <li><strong>By email:</strong> email <a href="mailto:medisyncmedicalsolutions@gmail.com?subject=Vision%20data%20deletion%20request">medisyncmedicalsolutions@gmail.com</a> from the address on your account, with the subject "Vision data deletion request". We will delete your account and confirm by email.</li>
       </ol>
-      <p>Uninstalling the app removes reports and settings stored on your device. Deleting your data does <strong>not</strong> cancel a subscription: cancel it in your Apple Account settings on iOS, or in Google Play on Android.</p>
+      <p>After deletion we may keep anonymized device quota counters to prevent free-tier abuse, and billing and invoice records where the law requires it, as described in <a href="#keep">how long we keep data</a>.</p>
+      <p>Deleting your account does <strong>not</strong> cancel a Google Play subscription: cancel it in Google Play first. A Web App subscription should be cancelled before you delete your account.</p>
 
       <h2 id="children">10. Children</h2>
       <p>Vision is for healthcare professionals and students and is not directed at children. We do not knowingly collect data from children.</p>
@@ -166,6 +182,16 @@
       Email: <a href="mailto:medisyncmedicalsolutions@gmail.com">medisyncmedicalsolutions@gmail.com</a></p>
       <p>This policy is governed by the laws of Uganda.</p>
     </article>
+    <!--DISCLAIMER-->
+    <div class="disclaimer" role="note" aria-label="Medical disclaimer">
+      <div class="container">
+        <div class="disclaimer-box">
+          <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v6M12 7.5v.01"/></svg>
+          <p>Vision is educational, non-diagnostic clinical decision support for qualified clinicians. It is <strong>not a medical device</strong>, is <strong>not FDA cleared or approved</strong>, and is <strong>not for emergency use</strong>. Results may contain errors or omissions and must be reviewed by a qualified clinician, whose judgement it does not replace. Questions: <a href="mailto:medisyncmedicalsolutions@gmail.com">medisyncmedicalsolutions@gmail.com</a> &middot; MediSync Medical Solutions.</p>
+        </div>
+      </div>
+    </div>
+    <!--/DISCLAIMER-->
   </main>
 
   <!--FOOTER-->
@@ -173,8 +199,8 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <div class="footer-brand"><svg class="logo" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#072367"/><path d="M14.5 9h7M16 9v6.5l-5.2 9.3A2.2 2.2 0 0 0 12.7 28h10.6a2.2 2.2 0 0 0 1.9-3.2L20 15.5V9" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.6 22.5h10.8" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>Vision</div>
-          <p>By MediSync Medical Solutions, Kampala, Uganda. On Android now, coming soon to iPhone.</p>
+          <div class="footer-brand"><img class="logo" src="assets/icon-192.png" width="36" height="36" alt="">Vision</div>
+          <p>By MediSync Medical Solutions, Kampala, Uganda. On Android, and on iPhone and desktop through the <a href="https://vision-reference-mcp-server--ajunamikedevs.replit.app" target="_blank" rel="noopener noreferrer">Vision Web App</a>.</p>
           <p><a href="mailto:medisyncmedicalsolutions@gmail.com">medisyncmedicalsolutions@gmail.com</a></p>
         </div>
         <div>
@@ -183,6 +209,7 @@
             <li><a href="index.html#features">Features</a></li>
             <li><a href="index.html#plans">Plans</a></li>
             <li><a href="https://play.google.com/store/apps/details?id=com.aistudio.vision.diagx" rel="noopener">Google Play</a></li>
+            <li><a href="https://x.com/VisionXrayCT" target="_blank" rel="noopener noreferrer">Scan interpretation on X</a></li>
           </ul>
         </div>
         <div>
@@ -198,6 +225,6 @@
     </div>
   </footer>
   <!--/FOOTER-->
-  <script src="assets/site.js?v=20261209b" defer></script>
+  <script src="assets/site.js?v=20261211" defer></script>
 </body>
 </html>

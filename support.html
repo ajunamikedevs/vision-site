@@ -7,11 +7,14 @@
   <meta name="description" content="Help with Vision: scans, subscriptions, restoring purchases, data deletion and reporting AI output.">
   <meta name="theme-color" content="#006874" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0e1415" media="(prefers-color-scheme: dark)">
-  <link rel="icon" type="image/png" href="assets/icon-512.png">
+  <meta property="og:image" content="https://ajunamikedevs.github.io/vision-site/assets/icon-1024.png">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Lexend:wght@400;500;600&display=swap">
-  <link rel="stylesheet" href="assets/style.css?v=20261209b">
+  <link rel="stylesheet" href="assets/style.css?v=20261211">
   <script>try{var t=localStorage.getItem('vision-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 </head>
 <body class="page">
@@ -21,7 +24,7 @@
   <header class="site-header">
     <nav class="container nav" aria-label="Main">
       <a class="brand" href="index.html">
-        <svg class="logo" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#072367"/><path d="M14.5 9h7M16 9v6.5l-5.2 9.3A2.2 2.2 0 0 0 12.7 28h10.6a2.2 2.2 0 0 0 1.9-3.2L20 15.5V9" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.6 22.5h10.8" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+        <img class="logo" src="assets/icon-192.png" width="36" height="36" alt="">
         <span>Vision</span>
       </a>
       <ul class="nav-links" id="nav-links">
@@ -52,7 +55,7 @@
       <div class="card contact-card">
         <div>
           <h2 style="margin-top:0">Email us</h2>
-          <p>We read every message. Include the <strong>App user ID</strong> from the account screen if your question is about scans or a subscription. Never send patient-identifiable information.</p>
+          <p>We read every message. Email from the address on your Vision account if your question is about scans or a subscription. Never send patient-identifiable information.</p>
           <p><a class="email-link" href="mailto:medisyncmedicalsolutions@gmail.com?subject=Vision%20support">medisyncmedicalsolutions@gmail.com</a></p>
         </div>
       </div>
@@ -76,13 +79,13 @@
       <p>On both platforms you keep Pro until the end of the period you have paid for. Uninstalling the app does not cancel a subscription.</p>
 
       <h2 id="restore">Restore purchases</h2>
-      <p>Paid but the app still shows Free, or moved to a new phone? Install Vision, open the account screen and tap <strong>Restore Purchases</strong>. On iPhone, be signed in with the same Apple Account you subscribed with; on Android, the same Google account in Google Play. If it still shows Free, email us with your App user ID.</p>
+      <p>Paid but the app still shows Free, or moved to a new phone? Install Vision, open the account screen and tap <strong>Restore Purchases</strong>. On iPhone, be signed in with the same Apple Account you subscribed with; on Android, the same Google account in Google Play. On the Web App, sign in with the same Google or email account. If it still shows Free, email us from your account email.</p>
 
       <h2 id="delete">Delete my data</h2>
-      <p>To delete the data our server holds (anonymous user ID, hashed device identifier, scan counts and subscription status):</p>
+      <p>To permanently delete your Vision account and its data (email address, Firebase user ID, scan counts and subscription record):</p>
       <ul>
-        <li><strong>In the app:</strong> open the account screen, tap <strong>Delete My Data</strong> and confirm.</li>
-        <li><strong>By email:</strong> copy the App user ID from the account screen and send it to <a href="mailto:medisyncmedicalsolutions@gmail.com?subject=Vision%20data%20deletion%20request">medisyncmedicalsolutions@gmail.com</a> with the subject "Vision data deletion request". We delete the record and confirm by email.</li>
+        <li><strong>In the app or the Web App:</strong> open your account, choose <strong>Delete Account &amp; Data</strong> and confirm.</li>
+        <li><strong>By email:</strong> email from the address on your Vision account to <a href="mailto:medisyncmedicalsolutions@gmail.com?subject=Vision%20data%20deletion%20request">medisyncmedicalsolutions@gmail.com</a> with the subject "Vision data deletion request". We delete the record and confirm by email.</li>
       </ul>
       <p>Deleting data does not cancel a subscription; cancel it in your Apple Account Settings (iOS) or Google Play (Android). See the <a href="privacy.html#delete">privacy policy</a> for details.</p>
 
@@ -91,6 +94,16 @@
         <p>We cannot give clinical advice by email. For an urgent clinical situation follow your local emergency procedures and seek senior or specialist review. Vision is not for emergency use.</p>
       </div>
     </div>
+    <!--DISCLAIMER-->
+    <div class="disclaimer" role="note" aria-label="Medical disclaimer">
+      <div class="container">
+        <div class="disclaimer-box">
+          <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v6M12 7.5v.01"/></svg>
+          <p>Vision is educational, non-diagnostic clinical decision support for qualified clinicians. It is <strong>not a medical device</strong>, is <strong>not FDA cleared or approved</strong>, and is <strong>not for emergency use</strong>. Results may contain errors or omissions and must be reviewed by a qualified clinician, whose judgement it does not replace. Questions: <a href="mailto:medisyncmedicalsolutions@gmail.com">medisyncmedicalsolutions@gmail.com</a> &middot; MediSync Medical Solutions.</p>
+        </div>
+      </div>
+    </div>
+    <!--/DISCLAIMER-->
   </main>
 
   <!--FOOTER-->
@@ -98,8 +111,8 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <div class="footer-brand"><svg class="logo" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#072367"/><path d="M14.5 9h7M16 9v6.5l-5.2 9.3A2.2 2.2 0 0 0 12.7 28h10.6a2.2 2.2 0 0 0 1.9-3.2L20 15.5V9" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.6 22.5h10.8" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>Vision</div>
-          <p>By MediSync Medical Solutions, Kampala, Uganda. On Android now, coming soon to iPhone.</p>
+          <div class="footer-brand"><img class="logo" src="assets/icon-192.png" width="36" height="36" alt="">Vision</div>
+          <p>By MediSync Medical Solutions, Kampala, Uganda. On Android, and on iPhone and desktop through the <a href="https://vision-reference-mcp-server--ajunamikedevs.replit.app" target="_blank" rel="noopener noreferrer">Vision Web App</a>.</p>
           <p><a href="mailto:medisyncmedicalsolutions@gmail.com">medisyncmedicalsolutions@gmail.com</a></p>
         </div>
         <div>
@@ -108,6 +121,7 @@
             <li><a href="index.html#features">Features</a></li>
             <li><a href="index.html#plans">Plans</a></li>
             <li><a href="https://play.google.com/store/apps/details?id=com.aistudio.vision.diagx" rel="noopener">Google Play</a></li>
+            <li><a href="https://x.com/VisionXrayCT" target="_blank" rel="noopener noreferrer">Scan interpretation on X</a></li>
           </ul>
         </div>
         <div>
@@ -123,6 +137,6 @@
     </div>
   </footer>
   <!--/FOOTER-->
-  <script src="assets/site.js?v=20261209b" defer></script>
+  <script src="assets/site.js?v=20261211" defer></script>
 </body>
 </html>
