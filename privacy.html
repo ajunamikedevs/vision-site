@@ -48,19 +48,19 @@
   <main id="main">
     <div class="container page-head">
       <h1>Privacy policy</h1>
-      <p>For the <strong>Vision</strong> app for Android and the <a href="https://vision-reference-mcp-server--ajunamikedevs.replit.app" target="_blank" rel="noopener noreferrer">Vision Web App</a> (a progressive web app for iPhone, desktop and other browsers), published by MediSync Medical Solutions. Effective date and last updated: December 11, 2026.</p>
+      <p>For the <strong>Vision</strong> app for Android and the <a href="https://vision-reference-mcp-server--ajunamikedevs.replit.app" target="_blank" rel="noopener noreferrer">Vision Web App</a> (a progressive web app for iPhone, desktop and other browsers), published by MediSync Medical Solutions. Effective date and last updated: December 12, 2026.</p>
     </div>
 
     <article class="container legal">
       <div class="notice" role="note">
         <h2 style="margin-top:0">The short version</h2>
         <ul>
-          <li>You sign in to Vision with Google or with an email and password, through Firebase Authentication. We keep your <strong>email address</strong>, your Firebase user ID and your sign-in method so we can run your account, keep your plan and scan allowance in sync between Android and the Web App, and send receipts and account notices.</li>
+          <li>You sign in to Vision with Google or with an email and password, through Firebase Authentication. We keep your <strong>email address</strong>, your Firebase user ID and your sign-in method so we can run your account, verify your email address, keep your Vision Pro plan and scan allowance in sync between Android and the Web App, and send receipts and account notices.</li>
           <li>When you tap Analyse, only the de-identified scan image you selected and the clinical context you typed are sent to the Vision server and to Google Gemini to produce the AI report. <strong>You must remove all patient identifiers first.</strong></li>
           <li>Sample cases need no upload. Opening one never uses a scan and sends no image to Google Gemini.</li>
           <li>We do <strong>not</strong> permanently store uploaded scans, clinical text or the generated reports.</li>
           <li>Payments are handled by Google Play and RevenueCat (Android) and by AgentaOS (Web App). We never see or store your full card number.</li>
-          <li>A hashed (one-way scrambled) device identifier is used only to enforce the free-tier allowance and prevent abuse.</li>
+          <li>One-way hashes of your email address and of a device identifier are used only to enforce free-tier allowances and prevent abuse. On the free tier we also check email domains against disposable-email blocklists.</li>
           <li>We do not use your data for advertising, we do not sell it, and we do not track you across other companies' apps or websites.</li>
           <li>To delete your account and data, choose <strong>Delete Account &amp; Data</strong> in the app or the Web App, or email <a href="mailto:medisyncmedicalsolutions@gmail.com">medisyncmedicalsolutions@gmail.com</a>.</li>
         </ul>
@@ -94,7 +94,7 @@
           <thead><tr><th scope="col">Data</th><th scope="col">Why</th><th scope="col">Kept by us?</th></tr></thead>
           <tbody>
             <tr><th scope="rowgroup" colspan="3">Account data</th></tr>
-            <tr><td>Email address</td><td>To create and run your account, sync your plan and allowance between Android and the Web App, and send receipts and account notices</td><td>Yes, while your account exists</td></tr>
+            <tr><td>Email address</td><td>To create and run your account, verify your email address, sync your Vision Pro plan and scan allowance between Android and the Web App, and send receipts and account notices</td><td>Yes, while your account exists</td></tr>
             <tr><td>Firebase user ID (UID) and sign-in method (Google Sign-In or email and password), through Firebase Authentication</td><td>To identify your account securely on Android and the web. Your password is handled by Firebase; we never see it.</td><td>Yes, while your account exists</td></tr>
             <tr><th scope="rowgroup" colspan="3">Scans and clinical context</th></tr>
             <tr><td>De-identified X-ray, CT, MRI or ultrasound image you choose to photograph or upload</td><td>To generate the AI report you asked for</td><td>No. Processed in transit only and not permanently stored on our server.</td></tr>
@@ -105,7 +105,8 @@
             <tr><td>Android: Google Play purchase token and product, and RevenueCat subscriber records</td><td>To confirm, restore and sync a Vision Pro subscription bought in Google Play</td><td>Yes</td></tr>
             <tr><th scope="rowgroup" colspan="3">Usage and quota data</th></tr>
             <tr><td>Scan counts and reset dates</td><td>To apply the Free (3 live scans a month) and Vision Pro (100 live scans a month) allowances</td><td>Yes</td></tr>
-            <tr><td>Hashed device identifier (a salted one-way hash; the raw identifier never leaves your device)</td><td>Only to enforce free-tier allowances and prevent abuse, so the free allowance cannot be reset by reinstalling or making new accounts. Not used for advertising or tracking.</td><td>Yes. See <a href="#keep">how long we keep data</a>.</td></tr>
+            <tr><td>Hashed email and device identifiers: one-way cryptographic hashes of a canonicalized (standardized) form of your email address and of a device identifier. The raw device identifier never leaves your device.</td><td>Only to enforce free-tier allowances and prevent abuse, so the free allowance cannot be reset by reinstalling or making new accounts. Not used for advertising or tracking.</td><td>Yes. See <a href="#keep">how long we keep data</a>.</td></tr>
+            <tr><td>Email domain check (free tier)</td><td>The domain of your email address is checked against disposable-email blocklists, to prevent abuse of the free tier</td><td>No extra data is collected for this check</td></tr>
             <tr><td>App integrity signals (Firebase App Check with Play Integrity on Android)</td><td>To confirm requests come from a genuine copy of the app and protect the service from abuse</td><td>No. We keep only the result of the check.</td></tr>
             <tr><td>Basic request logs (method, path, status code, time)</td><td>To run and secure the service</td><td>Briefly, for operations. They do not contain images or clinical text.</td></tr>
           </tbody>
@@ -146,7 +147,7 @@
       <ul>
         <li>Scan images, clinical text and AI reports: not permanently stored on our server; discarded once the analysis is returned to you.</li>
         <li>Email address, Firebase user ID, scan counts and subscription status: for as long as your account exists, until you choose Delete Account &amp; Data or ask us by email.</li>
-        <li>Anonymized device quota counters (the hashed device identifier and its free-scan count) may be kept after account deletion, only to stop the free allowance being reset by deleting and re-creating accounts.</li>
+        <li>One-way hashed email and device quota counters (not your raw email address) may be kept after account deletion, solely to prevent free-tier abuse, for example the free allowance being reset by deleting and re-creating an account.</li>
         <li>Billing records, invoices and transaction references: kept for as long as tax, accounting and other laws require, even after account deletion.</li>
         <li>Support emails: as long as needed to answer you and keep a record of the request.</li>
       </ul>
@@ -164,7 +165,7 @@
         <li><strong>In the app or the Web App:</strong> open your account and choose <strong>Delete Account &amp; Data</strong>, then confirm. Your account and user-scoped server data are deleted and the app's local data is cleared.</li>
         <li><strong>By email:</strong> email <a href="mailto:medisyncmedicalsolutions@gmail.com?subject=Vision%20data%20deletion%20request">medisyncmedicalsolutions@gmail.com</a> from the address on your account, with the subject "Vision data deletion request". We will delete your account and confirm by email.</li>
       </ol>
-      <p>After deletion we may keep anonymized device quota counters to prevent free-tier abuse, and billing and invoice records where the law requires it, as described in <a href="#keep">how long we keep data</a>.</p>
+      <p>After deletion we may keep one-way hashed email and device quota counters (not your raw email address) solely to prevent free-tier abuse, and billing and invoice records where the law requires it, as described in <a href="#keep">how long we keep data</a>.</p>
       <p>Deleting your account does <strong>not</strong> cancel a Google Play subscription: cancel it in Google Play first. A Web App subscription should be cancelled before you delete your account.</p>
 
       <h2 id="children">10. Children</h2>
